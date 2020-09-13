@@ -5,6 +5,12 @@
 net.Conn
 ```
 ```
+conn{
+net.Conn
+startInfo()addr,name
+endInfo()addr,name
+}
+
 server{
 listen()(listener)
 }
