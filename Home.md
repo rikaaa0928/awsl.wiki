@@ -16,11 +16,11 @@ listen()(listener)
 }
 
 listerer{
-accept(context){context,srvConn,err}//认证
+accept(context){context,srvConn,err}//认证，连接数统计
 close()
 }
 
-srvConn{
+ConnHandler{
 handle(client,router)
 read/write()//流量统计
 close()//连接数统计
